@@ -21,3 +21,34 @@ profiles.clj
 /src/sno/ebnf-*.lisp
 /target
 /web
+
+# Scratch: throwaway scripts, probes, and their output
+/scratch/
+
+# Project-local Maven repository (project.clj :local-repo)
+/.m2/
+
+# Clojure tooling
+/.cpcache/
+/.clj-kondo/.cache/
+/.lsp/.cache/
+/.calva/output-window/
+/.rebel_readline_history
+
+# Claude Code per-machine settings
+/.claude/settings.local.json
+
+# JVM and general output
+*.log
+*.out
+*.lst
+*.tmp
+
+# Editors and OS
+*~
+*.swp
+.DS_Store
+
+# Claude Code project guidance (local only)
+/CLAUDE.md
+/doc/spitbol-manual-v3.7.pdf
